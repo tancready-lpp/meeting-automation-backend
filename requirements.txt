@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pydub
+openai
+httpx
+python-multipart
